@@ -2,3 +2,5 @@ fastapi
 uvicorn
 mcp
 pydantic
+iran-insurance-mcp
+uv
